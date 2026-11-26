@@ -14,3 +14,4 @@ app/credentials/
 !knowledge_base/index/index.pkl
 tests/eval/results/
 groq key*.txt
+*.bak*
